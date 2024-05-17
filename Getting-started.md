@@ -18,7 +18,7 @@ public class StarsGame extends GameManager {
 
     public static void main(String[] args) {
         StarsGame sg = new StarsGame();
-        sg.enterLevel(new YourGameLevel(0), true);
+        sg.enterLevel(new YourGameLevel(0), true); //GameLevel, do_init
     }
 
 }
