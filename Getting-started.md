@@ -4,7 +4,7 @@
 **Fourth step:** instantiate a Window in your Constructor and show it\
 **Fifth step:** Enter a GameLevel
 
-### Example code:
+### Example code
 ```
 import com.ncept.engine.renderEngine.core.GameManager;
 import com.ncept.engine.renderEngine.core.Window;
